@@ -1,0 +1,60 @@
+<!-- Crie uma página composta por cabeçalho, corpo e rodapé. Inclua sessões de texto
+na página que possam ser acessadas através de links do header. Um dos links
+deverá levar para sessão que contenha um vídeo, inserido na página com as
+devidas tags do HTML, e que deve apresentar controles de play, volume, etc. O
+link do GitHub deve ser postado nos comentários. -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarefa I</title>
+  </head>
+  <body>
+    <header>
+      <!--CABEÇALHO-->
+      <h1>Meu primeiro site</h1>
+      <ul>
+        <nav>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#video">Vídeo</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </nav>
+      </ul>
+    </header>
+    <main>
+      <!--CORPO-->
+      <section id="sobre">
+        <h2>Sobre</h2>
+        <p>
+          O propósito deste site é contribuir para as boas práticas de HTML.
+        </p>
+      </section>
+      <section id="video">
+        <h2>Vídeo</h2>
+        <p>
+          Após o vídeo chegar em 100%, estaremos prontos para o próximo passo em
+          HTML. Dê o play!
+        </p>
+        <video controls width="400">
+          <source
+            src="./midias/0_Loading_Bar_Progress_Bar_3840x2160.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </section>
+      <section id="contato">
+        <h2>Contato</h2>
+        <p>Quer construir um site deste também? Entre em contato:</p>
+        <address>
+          <a href="mailto:arthurwingert067@gmail.com">Arthur Wingert</a>
+        </address>
+      </section>
+    </main>
+    <footer>
+      <!--RODAPÉ-->
+      <p>© 2025 - Meu Site</p>
+    </footer>
+  </body>
+</html>
